@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portfolio | Programador</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Mi<span>Portfolio.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#" class="active" data-tab="inicio">Inicio</a></li>
+                <li><a href="#" data-tab="sobre-mi">Sobre mí</a></li>
+                <li><a href="#" data-tab="habilidades">Habilidades</a></li>
+                <li><a href="#" data-tab="proyectos">Proyectos</a></li>
+                <li><a href="#" data-tab="contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="tab-content active">
+
+            <div class="hero">
+
+                <div class="hero-text">
+                    <p class="subtitle">HOLA, BIENVENIDO A MI PORTAFOLIO</p>
+
+                    <h1>Soy <span>Mauro Bustamante</span></h1>
+
+                    <h2>Programador</h2>
+
+                    <p>
+                        Me apasiona la tecnología, el desarrollo de software
+                        y la creación de soluciones digitales.
+                        Este espacio está dedicado a mostrar quién soy,
+                        mis conocimientos y los proyectos que desarrollo.
+                    </p>
+
+                    <button onclick="cambiarPestana('proyectos')">
+                        Ver mis proyectos
+                    </button>
+                </div>
+
+                <div class="hero-image">
+                    <img src="img/perfil.jpg" alt="Fotografía personal">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE MI -->
+        <section id="sobre-mi" class="tab-content">
+
+            <div class="section-title">
+                <p>CONOCEME</p>
+                <h1>Sobre mí</h1>
+            </div>
+
+            <div class="about-container">
+
+                <img src="img/perfil.jpg" alt="Sobre mí">
+
+                <div class="about-text">
+                    <h2>¿Quién soy?</h2>
+
+                    <p>
+                        Soy Mauro Bustamante, estudiante de programación
+                        con interés en el desarrollo de aplicaciones,
+                        páginas web y sistemas informáticos.
+                    </p>
+
+                    <p>
+                        Me considero una persona con facilidad para
+                        aprender, curiosidad por la tecnología y ganas
+                        constantes de mejorar mis habilidades.
+                    </p>
+
+                    <p>
+                        Mi objetivo es seguir creciendo profesionalmente,
+                        participar en nuevos proyectos y adquirir
+                        experiencia en el mundo de la programación.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HABILIDADES -->
+        <section id="habilidades" class="tab-content">
+
+            <div class="section-title">
+                <p>MI CONOCIMIENTO</p>
+                <h1>Habilidades y tecnologías</h1>
+            </div>
+
+            <div class="skills-container">
+
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>HTML</h3>
+                    <p>Estructuración de páginas web.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>CSS</h3>
+                    <p>Diseño y estilos de interfaces web.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <h3>JavaScript</h3>
+                    <p>Interactividad y funcionalidades web.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🐘</div>
+                    <h3>PHP</h3>
+                    <p>Desarrollo de aplicaciones del lado del servidor.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>SQL</h3>
+                    <p>Consultas y administración de bases de datos.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="tab-content">
+
+            <div class="section-title">
+                <p>MI TRABAJO</p>
+                <h1>Mis proyectos</h1>
+            </div>
+
+            <div class="projects-container">
+
+                <div class="project-card">
+                    <img src="img/proyecto1.jpg" alt="Sistema de stock">
+
+                    <div class="project-info">
+                        <h3>Sistema de gestión de stock</h3>
+
+                        <p>
+                            Sistema para administrar productos,
+                            categorías y cantidades de diferentes locales.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+
+                        <a href="proyectos/stock.html">Ver proyecto →</a>
+                    </div>
+                </div>
+
+
+                <div class="project-card">
+                    <img src="img/proyecto2.jpg" alt="Sistema veterinario">
+
+                    <div class="project-info">
+                        <h3>VetCompartido</h3>
+
+                        <p>
+                            Plataforma para gestionar veterinarias,
+                            clientes, mascotas e historiales médicos.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>PHP</span>
+                            <span>SQL</span>
+                        </div>
+
+                        <a href="proyectos/vetcompartido.html">Ver proyecto →</a>
+                    </div>
+                </div>
+
+
+                <div class="project-card">
+                    <img src="img/proyecto3.jpg" alt="Portfolio web">
+
+                    <div class="project-info">
+                        <h3>Desarrollo web</h3>
+
+                        <p>
+                            Creación de sitios web modernos,
+                            adaptables y con diseños personalizados.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="proyectos/desarrollo-web.html">Ver proyecto →</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="tab-content">
+
+            <div class="section-title">
+                <p>HABLEMOS</p>
+                <h1>Contacto</h1>
+            </div>
+
+            <div class="contact-container">
+
+                <h2>¿Tenés algún proyecto en mente?</h2>
+
+                <p>
+                    Estoy abierto a nuevas oportunidades,
+                    colaboraciones y proyectos.
+                    No dudes en contactarme.
+                </p>
+
+                <div class="contact-links">
+
+                    <a href="mailto:maurobustamante001@gmail.com">
+                        📧 Mi correo electrónico
+                    </a>
+
+                    <a href="https://github.com/" target="_blank">
+                        💻 Mi GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank">
+                        🔗 Mi LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 Mauro Bustamante | Portfolio de Programación</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
